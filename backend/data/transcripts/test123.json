@@ -1,0 +1,9 @@
+{
+    "full_text": "Hello everyone Welcome",
+    "segments": [
+        {
+            "text": "Hello everyone",
+            "start": 0.5
+        }
+    ]
+}
